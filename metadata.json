@@ -1,0 +1,5 @@
+{
+  "name": "AI Agent Workspace",
+  "description": "Hệ thống AI Agent tự động có khả năng crawl web, sinh code và quản lý nhiệm vụ trong không gian làm việc an toàn.",
+  "requestFramePermissions": []
+}
